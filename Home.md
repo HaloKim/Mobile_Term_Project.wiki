@@ -1,3 +1,6 @@
+## [Software Department] 2019 Mobile Term Project.
+## TITLE 
+
 ## [1. Target](https://github.com/HaloKim/Mobile_Term_Project/wiki/Target)
 ## [2. Contents](https://github.com/HaloKim/Mobile_Term_Project/wiki/Contents)
 ## [3. Brief Description](https://github.com/HaloKim/Mobile_Term_Project/wiki/Brief-Description)
