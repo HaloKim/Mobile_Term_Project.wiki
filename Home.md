@@ -1,1 +1,8 @@
-Welcome to the Mobile_Term_Project wiki!
+## [1. Main Goal](https://github.com/HaloKim/Mobile_Term_Project/wiki/Main-Goal)
+## [2. Target](https://github.com/HaloKim/Mobile_Term_Project/wiki/Target)
+## [3. Contents](https://github.com/HaloKim/Mobile_Term_Project/wiki/Contents)
+## [4. Brief Description](https://github.com/HaloKim/Mobile_Term_Project/wiki/Brief-Description)
+## [5. Key features](https://github.com/HaloKim/Mobile_Term_Project/wiki/Key-features)
+## [6. Technology](https://github.com/HaloKim/Mobile_Term_Project/wiki/Required-Technology)
+## [7. Member Role](https://github.com/HaloKim/Mobile_Term_Project/wiki/Member-Role)
+## [8. Timeline](https://github.com/HaloKim/Mobile_Term_Project/wiki/Timeline)
