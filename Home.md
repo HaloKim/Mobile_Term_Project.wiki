@@ -1,6 +1,7 @@
 ## [Software Department] 2019 Mobile Term Project.
 ## TITLE 
 <img src="https://github.com/HaloKim/Mobile_Term_Project/blob/master/아이콘.png" width="50%" height="50%">
+
 ## [1. Target](https://github.com/HaloKim/Mobile_Term_Project/wiki/1.-Target)
 ## [2. Contents](https://github.com/HaloKim/Mobile_Term_Project/wiki/2.-Contents)
 ## [3. Brief Description](https://github.com/HaloKim/Mobile_Term_Project/wiki/3.-Brief-Description)
